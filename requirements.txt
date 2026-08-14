@@ -1,0 +1,18 @@
+# --- Modelos ML ---
+xgboost
+catboost
+scikit-learn
+
+# --- Manipulación de datos y cálculo numérico ---
+pandas
+numpy
+scipy
+
+# --- Visualización e Interpretabilidad ---
+matplotlib
+seaborn
+shap
+
+# --- Entorno Jupyter / Notebooks ---
+ipykernel
+
